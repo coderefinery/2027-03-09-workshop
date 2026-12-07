@@ -33,10 +33,13 @@ To join any of the below mentioned groups, please sign up to the CodeRefinery wo
 
 We collect here the exercise groups that we know:
 
+- CSC - IT Center for Science, Keilaniemi, Espoo, Finland. Open for anyone. 
+- And yours?
+
 
 ## Instructors
 
-We will add the list of instructors here later.
+- TBA
 
 ## Workshop organizers
 
@@ -46,8 +49,8 @@ We will add the list of instructors here later.
 
 ## On-boarding
 
-- TBA
-- TBA
+- Richard Darst
+- Samantha Wittke
 
 ## Recording and broadcasting
 
