@@ -6,8 +6,8 @@ subject = "CodeRefinery workshop announcement"
 
 CodeRefinery invites everyone interested in writing more reproducible research code 
 to join the CodeRefinery workshop,
-**ADAPT DATES**,
+**March 9-11 and 16-18, 2027**,
 for free and online.
 
 For more information and registration, please visit:
-**LINK TO WORKSHOP PAGE**.
+https://coderefinery.github.io/2027-03-09-workshop/ .
