@@ -47,11 +47,11 @@ logos = [
 ]
 
 # adapt this
-registration_link = "https://example.org"
+registration_link = "https://indico.neic.no/event/303/"
 source_repo = "https://github.com/coderefinery/2027-03-09-workshop"
 
 # uncomment as soon as registration opens
-# registration_is_open = true
+registration_is_open = true
 
 # uncomment as soon as registration closes
 # registration_is_closed = true
