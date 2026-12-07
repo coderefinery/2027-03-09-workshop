@@ -10,9 +10,7 @@ be able to register it as a credit in your university study credit system.
 **Please make sure that your supervisor/study program accepts it**.
 
 Learners with a valid Aalto student number will automatically get the credit
-registered in Aalto systems.  Please note that this does not apply to
-participants affiliated with TU Delft or other universities who have own
-criteria for workshop certificates and credits.
+registered in Aalto systems.
 
 To obtain a certificate, you must be affiliated with a university, or similar
 research organisation. We expect you to **follow the 6 days** of the course and
