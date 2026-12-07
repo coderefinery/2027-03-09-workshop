@@ -3,4 +3,4 @@
 
 ### News
 
-- Here we will post latest news before/during the workshop
+- Dec '26: Registration is now open via the link below!
