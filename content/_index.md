@@ -39,7 +39,20 @@ We collect here the exercise groups that we know:
 
 ## Instructors
 
-- TBA
+- Susa Merz
+- Jarno Rantaharju
+- Oskar Taubert
+- Ina Pöhner
+- Federico Bianchini
+- Diana Iusan
+- Julia Sohkanen
+- Julia Mikhailova
+- Anja Virkkunen
+- Michele Mesiti
+- Sabry Razick
+- Frankie Robertson
+- Bahar Tasdighi
+- Thomas Pfau
 
 ## Workshop organizers
 
@@ -59,5 +72,10 @@ We collect here the exercise groups that we know:
 
 ## Local organizers, notes helpers and team leads
 
-- TBA
+- Samantha Wittke
+- Aurélie Vancraeyenest
+- Anni Järvenpää
+- Virginia Conde
+- Julia Mikhailova
+- Enrico Glerean
 - and you?
