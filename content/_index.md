@@ -33,7 +33,10 @@ To join any of the below mentioned groups, please sign up to the CodeRefinery wo
 
 We collect here the exercise groups that we know:
 
-- CSC - IT Center for Science, Keilaniemi, Espoo, Finland. Open for anyone. 
+- **CSC - IT Center for Science**, Keilaniemi, Espoo, Finland. Open for anyone. You will get the registration link after registering here.
+- **DTU – Technical University of Denmark**, Lyngby, Denmark.
+Local in-person exercise session and support during day 1-3 at DTU - Lyngby Campus.
+You have to do a separate registration for the in-person event in the [DTU Library calendar](https://www.bibliotek.dtu.dk/en/calendar/coderefinery-09032027?id=853092a0-ce0d-4a74-82c4-a866271dcedf)
 - And yours?
 
 
