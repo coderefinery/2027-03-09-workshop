@@ -56,6 +56,7 @@ You have to do a separate registration for the in-person event in the [DTU Libra
 - Frankie Robertson
 - Bahar Tasdighi
 - Thomas Pfau
+- Ashwin Mohanan
 
 ## Workshop organizers
 
